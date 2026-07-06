@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Lulis Shop</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 顶部头部 -->
+  <header class="shop-header">
+    <div class="header-btn" data-open-category>
+      <span class="icon">☰</span>
+      <span>分类</span>
+    </div>
+    <div class="header-btn" onclick="window.location.href='index.html'">
+      <span class="icon">🔍</span>
+      <span>搜索</span>
+    </div>
+    <div class="shop-logo" onclick="window.location.href='index.html'">Lulis Shop</div>
+    <span class="header-login">登录</span>
+    <span class="header-action">打开APP</span>
+  </header>
+
+  <!-- 顶部标签栏 -->
+  <nav class="tabs-bar">
+    <span class="tab active" data-tab="all" onclick="location.href='index.html?tab=all'">全部</span>
+    <span class="tab" data-tab="new" onclick="location.href='index.html?tab=new'">上新</span>
+    <span class="tab" data-tab="video" onclick="alert('小视频功能开发中')">小视频</span>
+    <span class="tab" data-tab="gallery" onclick="alert('图集功能开发中')">图集</span>
+  </nav>
+
+  <!-- 分类侧边抽屉 -->
+  <div class="category-overlay" id="categoryOverlay">
+    <div class="category-panel">
+      <div class="category-panel-head">
+        <span>全部分类</span>
+        <span class="close">&times;</span>
+      </div>
+      <div class="category-panel-body"></div>
+    </div>
+  </div>
+
+  <!-- 商品列表 -->
+  <main class="feed" id="productList"></main>
+
+  <!-- 联系悬浮按钮 -->
+  <div class="contact-fab" onclick="alert('Contact US\\n微信：lulis-shop\\n邮箱：service@lulis.com')">Contact US</div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    renderHome();
+  </script>
+</body>
+</html>
